@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary 💜</title>
+  <link href="https://fonts.googleapis.com/css2?family=Itim&family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --purple:#8b5cf6;
+      --purple-2:#a78bfa;
+      --bg:#f5f3ff;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:'Kanit',system-ui,-apple-system;
+      background:linear-gradient(180deg,var(--bg),#ede9fe);
+      color:#3b0764;
+    }
+    header{
+      padding:48px 16px; text-align:center;
+      background:radial-gradient(1200px 300px at top, #ddd6fe, transparent);
+    }
+    h1{font-family:'Itim'; font-size:40px; margin:0 0 8px}
+    .subtitle{opacity:.85}
+    .container{max-width:980px; margin:0 auto; padding:16px}
+    .card{
+      background:var(--card); border-radius:20px; padding:20px; margin:16px 0;
+      box-shadow:0 10px 30px rgba(139,92,246,.15)
+    }
+    .badge{
+      display:inline-block; padding:6px 12px; border-radius:999px;
+      background:#ede9fe; color:#5b21b6; font-weight:600
+    }
+    .countdown{
+      display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:12px
+    }
+    .box{background:#f5f3ff; border-radius:14px; padding:14px; text-align:center}
+    .num{font-size:28px; font-weight:700}
+    .label{font-size:12px; opacity:.8}
+
+    /* gallery */
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px}
+    .grid img{width:100%; height:160px; object-fit:cover; border-radius:14px}
+
+    /* video */
+    .video-wrap{position:relative; padding-top:56.25%; border-radius:16px; overflow:hidden}
+    .video-wrap iframe, .video-wrap video{position:absolute; inset:0; width:100%; height:100%}
+
+    footer{padding:32px 16px; text-align:center; opacity:.8}
+    .heart{color:var(--purple)}
+
+    /* cute floating hearts */
+    .float{position:fixed; inset:0; pointer-events:none; overflow:hidden}
+    .float span{position:absolute; animation:up 8s linear infinite; opacity:.4}
+    @keyframes up{from{transform:translateY(100vh)} to{transform:translateY(-10vh)}}
+  </style>
+</head>
+<body>
+  <div class="float" id="float"></div>
+  <header>
+    <h1>Happy Anniversary 2 m 💜</h1>
+    <div class="subtitle">ครบรอบสองเดือนแสนน่ารัก</div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <span class="badge">นับเวลาที่เราคบกัน</span>
+      <div class="countdown" id="counter">
+        <div class="box"><div class="num" id="d">0</div><div class="label">วัน</div></div>
+        <div class="box"><div class="num" id="h">0</div><div class="label">ชั่วโมง</div></div>
+        <div class="box"><div class="num" id="m">0</div><div class="label">นาที</div></div>
+        <div class="box"><div class="num" id="s">0</div><div class="label">วินาที</div></div>
+      </div>
+      <p style="margin-top:12px">เริ่มคบกันวันที่: <strong id="sinceText">20/10/2025</strong></p>
+    </section>
+
+    <section class="card">
+      <h2>รูปน่ารักๆที่มีน้องอิ๋งแอบถ่ายเป็นบางส่วน📸</h2>
+      <div class="grid">
+        <!-- เปลี่ยน src เป็นรูปของคุณเอง -->
+        <img src="images/55673.jpg" alt="memory 1" />
+        <img src="images/55674.jpg" alt="memory 2" />
+        <img src="images/55675.jpg" alt="memory 3" />
+        <img src="images/55676.jpg" alt="memory 4" />
+      </div>
+      <p style="font-size:13px;opacity:.8"><b></b></p>
+    </section>
+
+    <section class="card">
+      <h2>คลิปสุดน่ารัก🎬</h2>
+      <div class="video-wrap">
+        <!-- ทางเลือกที่ 1: ใส่วิดีโอไฟล์เอง -->
+        <video controls>
+          <source src="video/9e262b33-2f40-4fe3-b1b9-9fc653c02ffa.mp4" type="video/mp4" />
+        </video>
+        <!-- ทางเลือกที่ 2: ใส่ YouTube (คอมเมนต์ video ด้านบน แล้วใช้ iframe นี้)
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID" frameborder="0" allowfullscreen></iframe>
+        -->
+      </div>
+      <p style="font-size:13px;opacity:.8"><b></b></p>
+    </section>
+
+    <section class="card">
+      <h2>ข้อความจากน้องอิ๋งถึงพี่ดาวนี่💌</h2>
+      <p>สุขสันต์วันครบรอบ 2 เดือนนะคะ เค้าดีใจที่ยังมีอ้วนจนถึงทุกวันนี้ อยากให้อ้วนอยู่กับเค้าไปนานๆ</p> 
+      <p>ขอโทษที่บางครั้งทำตัวไม่ดี ทำให้อ้วนcry บ้างบางครั้ง เค้าอยากมีอ้วนไปทุกเทศกาล ทุกวันสำคัญ ทุกโอกาส ทุกวันครบรอบ ทุกความสำเร็จ</p>
+      <p>เค้าน่ะนะรักอ้วนมากมากเลย รักอ้วนมากที่สุดในโลก เค้ารักอ้วนมากจริงๆยอมรับเลยล่ะ เด็กอ้วนของช้านนนน อยู่กับเค้าอ้วนจะมีแต่ความสุข มีแต่รอยยิ้มเค้ารับปากเลย รักน้าหมูจิ๋ว รักที่สุดในจักรวาล อ่านจบแย้วก็มาตอบน้องอิ๋งนะ</p>
+    </section>
+  </main>
+
+  <footer>
+    จาก<span class="heart">♥</span> น้องอิ๋งแสนน่ารัก
+  </footer>
+
+  <script>
+    // ตั้งค่าวันเริ่มคบ (รูปแบบ YYYY-MM-DD)
+    const since = new Date('2025-10-20T00:00:00');
+    document.getElementById('sinceText').textContent = since.toLocaleDateString('th-TH');
+
+    function tick(){
+      const now = new Date();
+      let diff = Math.max(0, now - since);
+      const s = Math.floor(diff/1000)%60;
+      const m = Math.floor(diff/60000)%60;
+      const h = Math.floor(diff/3600000)%24;
+      const d = Math.floor(diff/86400000);
+      dEl.textContent=d; hEl.textContent=h; mEl.textContent=m; sEl.textContent=s;
+    }
+    const dEl=document.getElementById('d');
+    const hEl=document.getElementById('h');
+    const mEl=document.getElementById('m');
+    const sEl=document.getElementById('s');
+    setInterval(tick,1000); tick();
+
+    // floating hearts
+    const f=document.getElementById('float');
+    for(let i=0;i<18;i++){
+      const sp=document.createElement('span');
+      sp.textContent='💜';
+      sp.style.left=Math.random()*100+'%';
+      sp.style.animationDelay=Math.random()*8+'s';
+      sp.style.fontSize=12+Math.random()*18+'px';
+      f.appendChild(sp);
+    }
+  </script>
+</body>
+</html>
